@@ -1,0 +1,2 @@
+Welcome to the assisted-living wiki!
+This is a work in progress. Code will be uploaded soon. This wiki is brought to you by [Senior Guidance](http://www.seniorguidance.org/), a website dedicated to providing senior living resources for the elderly. Senior Guidance provides assisted living resources in all 50 states of the U.S. and in nearly 8000 cities.

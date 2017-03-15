@@ -1,2 +1,0 @@
-Welcome to the assisted-living wiki!
-This is a work in progress. Code will be uploaded soon. This wiki is brought to you by [Senior Guidance](http://www.seniorguidance.org/), a website dedicated to providing senior living resources for the elderly.
